@@ -1,0 +1,4 @@
+[ 2026-04-06 01:47:12,876 ] 29 root - INFO - Reading CSV file
+[ 2026-04-06 01:47:13,056 ] 40 root - INFO - Successfully converted CSV to JSON. Records: 11055
+[ 2026-04-06 01:47:13,056 ] 52 root - INFO - Connecting to MongoDB
+[ 2026-04-06 01:47:13,561 ] 63 root - INFO - Inserting records into MongoDB
